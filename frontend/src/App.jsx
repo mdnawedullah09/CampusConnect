@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = "http://localhost:5000/api";
+const API = "https://campusconnect-backend-byyb.onrender.com/api";
 
 function App() {
   const [token, setToken] = useState(localStorage.getItem("token") || "");
